@@ -60,7 +60,7 @@ If the construction of an array or an object is not well respected the request w
 | Command | Context | Mode | Details |
 |:---:|:---:|:---:|:---:|
 | create `room-id` | Response to the `create` command from client | *UDP* | Send the id of the newly created room |
-| join [ { `player-small-info` } ] { `room-info` } `color-id` | Response to the `join` command from client | *UDP* | Send a list containing player id and color id of each player in the room and the color id of the newly connected user |
+| join [ { `player-small-info` } ] { `room-info` } { `player-small-info` } | Response to the `join` command from client | *UDP* | Send a list containing player id and color id of each player in the room and the color id of the newly connected user |
 | list [ `id` ] | Response to the `list` command from client | *UDP* | Send the ids list of all the available rooms |
 | info { `room-info` } | Response to the `info` command from client | *UDP* | Send informations about the requested room
 
