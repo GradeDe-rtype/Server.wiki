@@ -94,7 +94,7 @@ If the construction of an array or an object is not well respected the request w
 | p_damage `player-id` `value` | A player receive a damage | *UDP* | Send this to all connected player |
 | p_death `player-id` | A player die | *UDP* | Send this to all connected player |
 | p_info { `player-info` } | Response to the `p_info` command from client | *UDP* | Send all the informations about the given player |
-| shot { `position` } | A player shot | *UDP* | Send this to all connected player |
+| shoot { `position` } | A player shoot | *UDP* | Send this to all connected player |
 | enemy { `enemy-info` } | A new enemy has been created | *UDP* | Send this to all connected player |
 | e_position `enemy-id` { `position` } | Timer | *UDP* | Send this to all connected player, after a delay |
 | e_damage `enemy-id` `value` | An enemy receive a damage | *UDP* | Send this to all connected player |
@@ -149,7 +149,7 @@ If the construction of an array or an object is not well respected the request w
 |:---:|:---:|:---:|:---:|
 | position { `position` } | Timer | *UDP* | Send the player position to the server, after a delay |
 | p_info `player-id` | The client want informations about a player | *TCP* -> Wait response `p_info` | Ask to the server all the informations about a player |
-| shot { `position` } | The player shot | *UDP* | Send the new shot position to the server |
+| shoot { `position` } | The player shoot | *UDP* | Send the new shoot position to the server |
 | e_info `enemy-id` | The client want informations about an enemy | *TCP* -> Wait response `e_info` | Ask to the server all the informations about an enemy |
 | ready | Response to the `wave` command from server | *UDP* | Send to the server that you are ready for the next wave |
 
