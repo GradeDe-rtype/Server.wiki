@@ -94,7 +94,8 @@ If the construction of an array or an object is not well respected the request w
 | p_damage `player-id` `value` | A player receive a damage | *UDP* | Send this to all connected player |
 | p_death `player-id` | A player die | *UDP* | Send this to all connected player |
 | p_info { `player-info` } | Response to the `p_info` command from client | *UDP* | Send all the informations about the given player |
-| shoot { `position` } | A player shoot | *UDP* | Send this to all connected player |
+| p_shoot { `position` } | A player shoot | *UDP* | Send this to all connected player |
+| e_shoot { `position` } | A player shoot | *UDP* | Send this to all connected player |
 | enemy { `enemy-info` } | A new enemy has been created | *UDP* | Send this to all connected player |
 | e_position `enemy-id` { `position` } | Timer | *UDP* | Send this to all connected player, after a delay |
 | e_damage `enemy-id` `value` | An enemy receive a damage | *UDP* | Send this to all connected player |
