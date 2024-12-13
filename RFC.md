@@ -101,7 +101,7 @@ If the construction of an array or an object is not well respected the request w
 | e_damage `enemy-id` `value` | An enemy receive a damage | *UDP* | Send this to all connected player |
 | e_death `enemy-id` | An enemy die | *UDP* | Send this to all connected player |
 | e_info { `enemy-info` } | Response to the `e_info` command from client | *UDP* | Send all the informations about the given enemy |
-| wave `wave-value` `enemy-count` | A new wave will start | *TCP* -> Wait response `ready` | Send this to all connected player, wait that each player send the command `ready` before starting the new wave |
+| wave `wave-value` | A new wave will start | *TCP* -> Wait response `ready` | Send this to all connected player, wait that each player send the command `ready` before starting the new wave |
 | end `score` | End of the game | *UDP* | Send this to all connected player |
 
 </div>
