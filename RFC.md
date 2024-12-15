@@ -93,13 +93,13 @@ If the construction of an array or an object is not well respected the request w
 | p_position `player-id` { `position` } | Timer | *UDP* | Send this to all connected player, for each user, after a delay |
 | p_damage `player-id` `value` | A player receive a damage | *UDP* | Send this to all connected player |
 | p_death `player-id` | A player die | *UDP* | Send this to all connected player |
-| p_info { `player-info` } | Response to the `p_info` command from client | *UDP* | Send all the informations about the given player |
 | p_shoot { `position` } | A player shoot | *UDP* | Send this to all connected player |
-| e_shoot { `position` } | A player shoot | *UDP* | Send this to all connected player |
+| p_info { `player-info` } | Response to the `p_info` command from client | *UDP* | Send all the informations about the given player |
 | enemy { `enemy-info` } | A new enemy has been created | *UDP* | Send this to all connected player |
 | e_position `enemy-id` { `position` } | Timer | *UDP* | Send this to all connected player, after a delay |
 | e_damage `enemy-id` `value` | An enemy receive a damage | *UDP* | Send this to all connected player |
 | e_death `enemy-id` | An enemy die | *UDP* | Send this to all connected player |
+| e_shoot { `position` } | A player shoot | *UDP* | Send this to all connected player |
 | e_info { `enemy-info` } | Response to the `e_info` command from client | *UDP* | Send all the informations about the given enemy |
 | wave `wave-value` | A new wave will start | *TCP* -> Wait response `ready` | Send this to all connected player, wait that each player send the command `ready` before starting the new wave |
 | end `score` | End of the game | *UDP* | Send this to all connected player |
