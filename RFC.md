@@ -75,6 +75,7 @@ If the construction of an array or an object is not well respected the request w
 | Command | Context | Mode | Details |
 |:---:|:---:|:---:|:---:|
 | connect { `player-small-info` } | A new player join the room | *UDP* | Send this to all connected player |
+| connect_you { `player-small-info` } | You join the room | *UDP* | Send this to all connected player |
 | disconnect `player-id` | A player disconnect | *UDP* | Send this to all connected player |
 | color { `player-small-info` } | A player change his color | *UDP* | Send this to all connected player |
 | mode `game-mode-id` | A player change the game mode of the room | *UDP* | Send this to all connected player |
