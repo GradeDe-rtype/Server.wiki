@@ -1,4 +1,4 @@
-# `RType::Game` architecture
+# Architecture
 
 ```mermaid
 sequenceDiagram
