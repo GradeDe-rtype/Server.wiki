@@ -1,10 +1,10 @@
 ## **Table of Contents**
 
-1. [Server Documentation](#server-documentation)  
-2. [Comparative Study of the Network](#comparative-study-of-the-network-system)  
-3. [Game](#game)  
-4. [Network](#network)  
-5. [RFC](#rfc)  
+1. [Server Documentation](#1-server-documentation)  
+2. [Comparative Study of the Network](#2-comparative-study-of-the-network-system)  
+3. [Game](#3-game)  
+4. [Network](#4-network)  
+5. [RFC](#5-rfc)  
 
 ---
 
