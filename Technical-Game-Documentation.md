@@ -1,3 +1,5 @@
+
+
 # namespace RType::Game
 
 ## Colors class
