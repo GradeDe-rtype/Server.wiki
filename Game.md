@@ -1,4 +1,49 @@
+# `RType::Game` architecture
 
+```mermaid
+sequenceDiagram
+    participant Server as Server
+    participant Command as Command Processor
+    participant Room as Game Room
+    participant Player as Player
+    participant Monster as Monster
+    participant Shoot as Shoot
+
+    Server->>Command: Send network commands
+    Command->>Room: Process command to manage Rooms
+    Room->>Player: Add/Remove Player
+    Room->>Monster: Spawn Monsters
+    Player->>Shoot: Trigger Shoot when Player shoots
+    Monster->>Shoot: Trigger Shoot when Monster shoots
+    Shoot->>Room: Update active projectiles
+    Shoot->>Room: Check for boundaries and collisions
+
+    loop Game Loop
+        Room->>Player: Update Player position/status
+        Room->>Monster: Update Monster position/status
+        Room->>Shoot: Update and manage all active shots
+        Shoot->>Room: Report inactive shots
+        Room-->>Command: Send state updates
+        Command-->>Server: Sync game state
+    end
+```
+
+---
+
+## **Explanation**:
+1. **Server**: Manages the connection and communication with the client(s).
+2. **Command Processor**: Handles incoming network commands and processes them to interact with the game logic (e.g., creating rooms, adding/removing players).
+3. **Room**: Represents the game instance where players, monsters, and game entities interact.
+4. **Player**: Entities controlled by users that can perform actions like moving and shooting.
+5. **Monster**: Autonomous game entities managed by the room, capable of shooting and interacting with players.
+6. **Shoot**: Represents projectiles triggered by both players and monsters. It updates its position, checks boundaries, and detects collisions.
+
+---
+
+This architecture ensures a clear flow of data:
+- The **server** and **command processor** handle all network interactions.
+- **Rooms** manage game entities (`Player`, `Monster`) and handle game logic in the game loop.
+- **Shoots** are managed within the room to ensure their lifecycle (update and deactivation) aligns with the game state.
 
 # namespace RType::Game
 
