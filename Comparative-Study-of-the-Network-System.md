@@ -1,7 +1,3 @@
-# **Technical and Comparative Study of the Network System**
-
----
-
 ## **1. Introduction**
 
 The network system in the **R-Type** project is a **TCP-based server-client architecture** implemented using **Boost.Asio**. It provides efficient and scalable management of real-time communications between the server and multiple clients, while ensuring a clear separation of responsibilities (client handling, room management, and command processing).
