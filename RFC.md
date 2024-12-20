@@ -28,7 +28,7 @@
 | player-info | `id`: The player id <br> `color`: The color id <br> `health`: The player current health <br> `x`: The current player x position <br> `y`: The current player y position | `p_info {id:0,color:0,health:100,x:0,y:0}` |
 | room-info | `id`: The room id <br> `name`: The room name <br> `count`: How many players are in the room <br> `mode`: The game mode | `r_info {id:0,name:my_room,count:1,mode:1}` |
 | enemy-info | `id`: The enemy id <br> `type`: The enemy type <br> `size`: The enemy size <br> `health`: The enemy current health <br> `x`: The current enemy x position <br> `y`: The current enemy y position | `e_info {id:0,type:0,size:0,health:100,x:0,y:0}` |
-| shoot-info | `id`: The shoot id <br> `from`: `player` if the shoot is from a player, else `enemy` <br> `x`: The current player x position <br> `y`: The current player y position | `shoot {id:0,from:player,x:0,y:0}` |
+| shoot-info | `id`: The shoot id <br> `from`: `player` if the shoot is from a player, else `enemy` <br> `related`: id of the related entity <br> `x`: The current player x position <br> `y`: The current player y position | `shoot {id:0,from:player,related:0,x:0,y:0}` |
 | position | `x`: x position <br> `y`: y position | `position {x:0,y:0}` |
 
 </div>
