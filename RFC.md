@@ -110,7 +110,6 @@ If the construction of an array or an object is not well respected the request w
 | e_position `enemy-id` { `position` } | Timer | *UDP* | Send this to all connected player, after a delay |
 | e_damage `enemy-id` `value` | An enemy receive a damage | *UDP* | Send this to all connected player |
 | e_death `enemy-id` | An enemy die | *UDP* | Send this to all connected player |
-| e_shoot { `position` } | A player shoot | *UDP* | Send this to all connected player |
 | e_info { `enemy-info` } | Response to the `e_info` command from client | *UDP* | Send all the informations about the given enemy |
 | shoot { `shoot-info` } | A shoot is created | *UDP* | Send this to all connected player |
 | s_info { `shoot-info` } | Timer | *UDP* | Send this to all connected player, after a delay |
